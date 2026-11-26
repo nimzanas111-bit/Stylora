@@ -1,2 +1,2 @@
 # Stylora
-the new AI fashion tool
+Most compatible AI fashion tool
